@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZAYD TECH – Mobile Development</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; color: #ffffff; background: #0a0f33; }
+        header { text-align: center; padding: 100px 20px; background: linear-gradient(135deg, #0a0f33, #6b2bd9); animation: fadeIn 1.5s ease-in-out; }
+        header img { max-width: 180px; margin-bottom: 20px; filter: drop-shadow(0 0 12px rgba(255,255,255,0.4)); }
+        h1 { font-size: 3.4rem; margin: 0; }
+        h2 { font-size: 2.4rem; margin-top: 50px; text-align: center; }
+        p { font-size: 1.15rem; line-height: 1.7; }
+        .section { padding: 70px 20px; max-width: 1200px; margin: auto; animation: fadeIn 1s ease-in-out; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; margin-top: 50px; }
+        .card { background: #14205a; padding: 30px; border-radius: 15px; box-shadow: 0 0 14px rgba(255,255,255,0.08); transform: translateY(0); transition: 0.3s; }
+        .card:hover { transform: translateY(-8px); box-shadow: 0 0 20px rgba(255,255,255,0.15); }
+        .faq-item { margin-bottom: 25px; }
+        .faq-item h4 { margin-bottom: 10px; }
+        footer { background: #020617; padding: 50px 20px; text-align: center; font-size: 0.9rem; }
+        a { color: #4fa3ff; text-decoration: none; }
+        .image-banner { width: 100%; max-width: 900px; display: block; margin: 40px auto; border-radius: 12px; }
+
+        /* Contact Form */
+        form { background: #111c4d; padding: 30px; border-radius: 12px; max-width: 600px; margin: auto; box-shadow: 0 0 20px rgba(255,255,255,0.08); }
+        input, textarea { width: 100%; padding: 12px; margin-top: 10px; border: none; border-radius: 8px; font-size: 1rem; }
+        button { margin-top: 20px; background: #4fa3ff; border: none; padding: 15px 25px; border-radius: 10px; font-size: 1.1rem; color: #fff; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #78b7ff; }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.4rem; }
+            .section { padding: 50px 15px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Feature Image ZAYD TECH Mobile.png" alt="ZAYD TECH Illustration" />
+        <h1>ZAYD TECH</h1>
+        <p>Modern, fast and innovative mobile application development</p>
+    </header>
+
+    <section class="section" id="about">
+        <h2>About Us</h2>
+        <p>
+            At <strong>ZAYD TECH</strong>, we build fast, elegant and scalable mobile applications.
+            We transform your ideas into complete digital products, optimized for performance and growth.
+            Our team blends expertise, creativity and passion to deliver outstanding results.
+        </p>
+        <img class="image-banner" src="Logo ZAYD TECH Mobile Development.png" alt="Logo ZAYD TECH" />
+    </section>
+
+    <section class="section" id="services">
+        <h2>Our Services</h2>
+        <div class="features">
+            <div class="card">
+                <h3>Mobile Development</h3>
+                <p>Custom Android & iOS applications that are fast, scalable and secure.</p>
+            </div>
+            <div class="card">
+                <h3>UI / UX Design</h3>
+                <p>Sleek, modern and intuitive interfaces tailored to your brand identity.</p>
+            </div>
+            <div class="card">
+                <h3>Maintenance & Optimization</h3>
+                <p>Continuous support, monitoring and performance enhancements.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Your Name" required />
+
+            <label>Email</label>
+            <input type="email" placeholder="Your Email" required />
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <section class="section" id="faq">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+            <h4>How long does it take to develop an app?</h4>
+            <p>Usually between 3 and 8 weeks depending on complexity.</p>
+        </div>
+        <div class="faq-item">
+            <h4>Can you publish the app on the stores?</h4>
+            <p>Yes! We handle publishing on both Google Play and the App Store.</p>
+        </div>
+        <div class="faq-item">
+            <h4>Do you offer post-launch support?</h4>
+            <p>Absolutely. We offer flexible maintenance and support plans.</p>
+        </div>
+    </section>
+
+    <section class="section" id="privacy">
+        <h2>Privacy Policy</h2>
+        <p>
+            We respect your privacy. All collected data is used exclusively to improve our services and is never shared without your explicit consent.
+        </p>
+    </section>
+
+    <footer>
+        © 2025 ZAYD TECH — All rights reserved • <a href="#privacy">Privacy Policy</a>
+    </footer>
+</body>
+</html>
